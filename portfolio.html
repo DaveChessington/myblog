@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Protafolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="resources/styles.css">
+
+</head>
+
+<body>
+    <main>
+        <header>
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">
+                        <img src="resources\images\axis_cloud.png" class="img-fluid me-2" style="max-height: 60px;"
+                            alt="Mi logo" class="logo">
+                    </a>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarText">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                            <li class="nav-item"><a href="about.html" class="nav-link">Sobre Mí</a></li>
+                            <li class="nav-item"><a href="portfolio.html" class="nav-link">Portafolio</a></li>
+                            <li class="nav-item"><a href="contact.html" class="nav-link">Contacto</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </nav>
+        </header>
+<section id="hero" class="text-center py-5">
+            <div class="container text-center">
+                <img src="https://miro.medium.com/v2/resize:fit:1400/0*__5nhm_2qHSrTVoZ" class="hero-bg">
+                <div class="jumbotron">
+                    <h1 class="display-4">Portafolio</h1>
+                    <p class="lead">En esta sección encontrarás algunos de los proyectos en los que he trabajado, donde
+                        aplico mis conocimientos en programación, diseño y desarrollo de software. Cada proyecto
+                        representa un reto superado, una nueva habilidad adquirida y mi compromiso por seguir
+                        aprendiendo y mejorando constantemente.
+                    </p>
+                    <hr class="my-4">
+                    <p>
+                        Aquí es donde mis ideas toman forma. Proyectos reales, retos reales, soluciones reales.
+                        <strong>¿Listo para verlas?</strong>
+                    </p>
+                    <p class="lead text-center">
+                        <a class="btn btn-primary btn-lg" href="#favoritos" role="button">Más información</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="favoritos" class="container">
+            <h1>Mis Proyectos Favoritos</h1>
+            <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="card mb-3">
+                            <img src="resources\images\logo_bienvenida.png" class="img-fluid w-50 d-block mx-auto p-3"
+                                alt="...">
+                            <div class="card-body">
+                                <h5 class="card-title">Track The Groove</h5>
+                                <p class="card-text">Track the Groove es un proyecto desarrollado utilizando el
+                                    framework Flet, diseñado para simular un sistema de gestión de inventario para una
+                                    tienda de formatos musicales. La aplicación integra una base de datos en SQLite para
+                                    el almacenamiento y manejo persistente de la información, y emplea librerías como
+                                    Pandas para el procesamiento masivo de datos y Matplotlib para la generación de
+                                    visualizaciones analíticas.
+                                    Además, aprovecha los componentes gráficos nativos de Flet para construir una
+                                    interfaz interactiva, manteniendo una estructura modular y orientada a la
+                                    escalabilidad del sistema.</p>
+                                <!-- Contenedor centrado añadido aquí -->
+                                <div class="text-center"> 
+                                    <strong><a href="https://github.com/DaveChessington/Track-the-Groove">ver
+                                            Repositorio</a></strong>
+                                </div>
+                                <p class="card-text"><small class="text-muted">Hace 5 meses</small></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="card mb-3">
+                            <img src="resources/images/DAVID-GPT.png" class="img-fluid w-50 d-block mx-auto p-3"
+                                alt="...">
+                            <div class="card-body">
+                                <h2 class="card-title">Chat-BoT</h2>
+                                <p class="card-text">Este proyecto se fundamenta en el uso del framework LangChain,
+                                    orientado al desarrollo de aplicaciones basadas en Large Language Models (LLMs)
+                                    mediante la composición de cadenas, agentes y conectores de datos. Está inspirado en
+                                    la arquitectura de chatbots conversacionales y presenta una interfaz de usuario
+                                    intuitiva, desarrollada para facilitar la interacción con diferentes modelos de
+                                    lenguaje. Emplea SQLite para el almacenamiento local básico y AWS S3 para gestionar
+                                    conversaciones de forma escalable y aislada por usuario. Además, soporta múltiples
+                                    proveedores de modelos de lenguaje, como OpenAI y Gemini, permitiendo una capa de
+                                    inferencia flexible y extensible.</p>
+                                <!-- Contenedor centrado añadido aquí -->
+                                <div class="text-center">
+                                    <strong><a href="https://github.com/DaveChessington/chatbot">ver
+                                            Repositorio</a></strong>
+                                </div>
+                                <p class="card-text"><small class="text-muted">Hace 1 semana</small></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="card mb-3">
+                            <img src="resources\images\empresa.png" class="img-fluid w-50 d-block mx-auto p-3"
+                                alt="...">
+                            <div class="card-body">
+                                <h2 class="card-title">Menu de adminsitración de Empleados</h2>
+                                <p class="card-text">Este es uno de mis primeros proyectos desarrollados con el
+                                    framework Flet. En él puse en práctica mis conocimientos iniciales de programación
+                                    orientada a objetos, aplicando conceptos fundamentales como herencia, polimorfismo y
+                                    otros principios básicos del paradigma.</p>
+                                <!-- Contenedor centrado añadido aquí -->
+                                <div class="text-center">
+                                    <strong><a href="https://github.com/DaveChessington/proyecto-poo">ver
+                                            Repositorio</a></strong>
+                                </div>
+                                <p class="card-text"><small class="text-muted">Hace 8 meses</small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+
+<section id="paginas_web" class="container">
+            <h1>Mis Páginas Web</h1>
+            <h2><a href="https://davechessington.github.io/tech-repair-web-page/">Tech Repair WebSite</a></h2>
+            <div class="text-center">
+                <img class="img-fluid w-80 d-block mx-auto p-3" src="resources\images\tech_reapir.png">
+            </div>
+            <p>Sitio web estático tipo landing page diseñado para una tienda de reparación y soporte técnico. Incluye
+                secciones informativas como servicios, precios, testimonios, preguntas frecuentes y formulario de
+                contacto.
+                El sitio utiliza una estructura modular basada en HTML5, componentes responsivos y estilos
+                personalizados, integrando elementos como tarjetas de servicio, hero banners y secciones organizadas
+                mediante contenedores flexibles. Es un proyecto orientado a la presentación comercial y práctica de
+                diseño web.</p>
+            <!-- Clase text-center añadida aquí -->
+            <small class="text-muted text-center d-block"><a href="https://github.com/DaveChessington/tech-repair-web-page">Link al
+                    Repositorio</a></small>
+            
+            <h2><a href="https://davechessington.github.io/sitio-congreso/">Sitio del Congreso de Ingenierías</a></h2>
+            <div class="text-center">
+                <img class="img-fluid w-80 d-block mx-auto p-3" src="resources\images\congreso_site.png">
+            </div>
+            <p>Página institucional desarrollada para presentar la información completa de un congreso académico.
+                Organiza el contenido en secciones como agenda, conferencias, talleres, ubicación, participantes y
+                registro.
+                La interfaz emplea HTML semántico, navegación fija, secciones tipo hero e imágenes de referencia. Su
+                diseño prioriza claridad y estructura informativa, simulando un portal real de evento académico. Es un
+                ejemplo de sitio estático orientado a difusión de eventos y gestión básica de información.</p>
+            <!-- Clase text-center añadida aquí -->
+            <small class="text-muted text-center d-block"><a href="https://github.com/DaveChessington/sitio-congreso">Link al
+                    Repositorio</a></small>
+            
+            <h2><a href="https://davechessington.github.io/axis_cloud/">Pagina Web Axis Cloud</a></h2>
+            <div class="text-center">
+                <img class="img-fluid w-80 d-block mx-auto p-3" src="resources\images\axis_site.png">
+            </div>
+            <p>Landing page corporativa para una empresa ficticia de servicios cloud. Presenta ofertas como despliegue,
+                escalado, migración, disponibilidad, consultorías y soporte.
+                Incluye secciones de ventajas competitivas, portafolio de servicios, testimonios, FAQ y contacto. Emplea
+                HTML5, diseño dividido por bloques, elementos gráficos de promoción, y estructura típica de sitios
+                comerciales orientados a tecnología empresarial. Funciona como práctica de diseño UI/UX con enfoque
+                corporativo.</p>
+            <!-- Clase text-center añadida aquí (ya estaba, pero añadí d-block para asegurar el centrado) -->
+            <small class="text-muted text-center d-block"><a href="https://github.com/DaveChessington/axis_cloud">Link al
+                    Repositorio</a></small>
+        </section>
+
+        <section id="otros" class="container my-5">
+            <h1 class="mb-4">Más Proyectos</h1>
+            <!-- Added row and column classes for Bootstrap grid layout -->
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+                <!-- Card 1 -->
+                <div class="col">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_JZgjeGKmnjvMvkqFYMfKCvtp9XrFlx2pXg&s"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Programa de Operaciones de sistemas numericos</h5>
+                            <p class="card-text">Es una herramienta en Python con interfaz Tkinter que permite convertir
+                                y
+                                realizar operaciones aritméticas entre sistemas numéricos como decimal, binario, octal y
+                                hexadecimal. Sus algoritmos fueron implementados manualmente como ejercicios de lógica
+                                para
+                                comprender el funcionamiento interno de cada base.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0LRNsyFrTvnf44_f_0W_d6U7mH91XJhMLmA&s"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Toolkit de Métodos Numéricos</h5>
+                            <p class="card-text">Es una herramienta en Python que implementa varios métodos numéricos
+                                —incluyendo Newton–Raphson, Punto Fijo, Jacobi, Gauss–Jordan, LU, Trapecio y Simpson—
+                                mediante
+                                algoritmos desarrollados manualmente. Utiliza estructuras básicas de datos, apoyo
+                                simbólico con
+                                SymPy y una interfaz sencilla en Tkinter para facilitar la resolución de problemas
+                                matemáticos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://94fa3c88.delivery.rocketcdn.me/es/files/2023/05/sympy-datascientest2.jpg"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">PyCalc Calculadora Suite</h5>
+                            <p class="card-text">PyCalc Suite es un proyecto desarrollado en Python utilizando Tkinter
+                                para la
+                                construcción de una interfaz gráfica intuitiva.
+                                La versión avanzada integra SymPy para el análisis simbólico, permitiendo evaluar
+                                expresiones
+                                matemáticas de mayor complejidad con un motor de procesamiento robusto.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://ar-media.hptiendaenlinea.com/magefan_blog/Qu_es_una_API_y_c_mo_funciona.png"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Product Manager</h5>
+                            <p class="card-text">Product Manager es una aplicación en Python que integra una interfaz en
+                                Flet
+                                con un servicio REST externo para gestionar productos. Implementa un CRUD completo,
+                                utiliza
+                                solicitudes HTTP con JSON y define un modelo de datos mediante la clase Producto.
+                                Funciona como
+                                un cliente UI que consume un backend REST alojado localmente..</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm2uJ8KcRe066X05E5kZmPokyA6LAoUiHp_w&s"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">ReflexStudent Manager</h5>
+                            <p class="card-text">ReflexStudent Manager es una aplicación web desarrollada con Reflex,
+                                orientada
+                                a probar y demostrar operaciones CRUD sobre la entidad Alumno mediante una arquitectura
+                                reactiva
+                                y asincrónica.
+                                La aplicación utiliza asyncpg para conectarse a una base de datos PostgreSQL.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="personales" class="container">
+            <h1>Work in Progress</h1>
+
+            <!-- Este es el contenedor de la fila principal -->
+            <div class="row g-4">
+
+                <!-- Primera Columna (contiene la primera tarjeta) -->
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm overflow-hidden h-100">
+                        <!-- La imagen debe ir antes del primer card-body si es card-img-top -->
+                        <img class="text-center" src="https://www.heraldoleon.mx/wp-content/uploads/2024/08/udl.jpg"
+                        alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Sistema de Inventario</h5>
+                            <p class="card-text">Es una plataforma de gestión de inventarios desarrollada como parte del
+                                servicio social profesional en el Departamento de Centro de Cómputo y Redes. El sistema
+                                está
+                                construido utilizando Django como framework principal y está siendo desarrollado por un
+                                equipo
+                                de cuatro integrantes.
+                                <!-- ... (texto omitido para brevedad) ... -->
+                                El backend se construye bajo principios REST, con autenticación basada en tokens y
+                                separación
+                                clara entre lógica de dominio, acceso a datos y capa de servicios. La gestión de
+                                inventario
+                                incluye control granular de hardware, periféricos, equipos de red y materiales
+                                institucionales,
+                                orientado al flujo operativo del departamento.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Segunda Columna (contiene la segunda tarjeta) -->
+                <div class="col-md-6">
+                    <!-- Eliminamos la clase mb-3 redundante si ya estamos en un row g-4 -->
+                    <div class="card border-0 shadow-sm overflow-hidden h-100">
+                        <img src="resources\images\study_hall.png" class="text-center" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Portal Académico Serverless en AWS</h5>
+                            <p class="card-text">Es una aplicación web académica desarrollada bajo una arquitectura
+                                completamente serverless en AWS. El sistema permite registrar alumnos, materias y
+                                escuelas,
+                                implementando operaciones de alta, consulta y administración mediante servicios
+                                gestionados.
+
+                                <!-- ... (texto omitido para brevedad) ... -->
+
+                                Este proyecto sirve como práctica avanzada de computación en la nube y diseño de
+                                aplicaciones
+                                distribuidas sin servidor.
+                            </p>
+                            <p>
+                                Repositorio: <a href="https://github.com/DaveChessington/schools-site"
+                                    class="card-link">https://github.com/DaveChessington/schools-site</a><br>
+                                Git Hub Pages: <a href="https://davechessington.github.io/schools-site/"
+                                    class="card-link">https://davechessington.github.io/schools-site/</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- Footer -->
+        <footer class="py-4 bg-body-tertiary">
+            <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <small class="text-muted">
+                    © 2025| Todos los derechos reservados
+                </small>
+            </div>
+        </footer>
+    </main>
+</body>
